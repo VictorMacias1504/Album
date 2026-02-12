@@ -1,0 +1,78 @@
+.pagina {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.cabecera {
+  margin-bottom: 30px;
+  border-bottom: 2px solid red;
+  padding-bottom: 10px;
+}
+
+.titulo-principal {
+  color: red;
+  font-family: Arial, sans-serif;
+}
+
+
+.contenedor-fotos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.cuadro-foto {
+  background-color: #444;
+  border: 1px solid #666;
+  width: 200px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.foto-miniatura {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.texto-foto {
+  padding: 10px;
+}
+
+.ventana-negra {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cuadro-blanco {
+  background-color: white;
+  color: black;
+  padding: 30px;
+  width: 400px;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.boton-cerrar {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  width: 100%;
+  margin-top: 10px;
+}
